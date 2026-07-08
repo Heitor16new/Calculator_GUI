@@ -10,7 +10,7 @@ def calculate():
         result = str(eval(entry_var.get()))
         entry_var.set(result)
     except Exception:
-        entry_var.set("Error found")
+        entry_var.set("Error found here")
 
 # Function to clear the display
 def clear():
